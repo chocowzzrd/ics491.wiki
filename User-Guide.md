@@ -15,3 +15,13 @@
 4. Start up your local host server and run the program from the enterLogin.html file
 ![](http://imgur.com/ANXTyXW)
 [image 5](http://imgur.com/ANXTyXW)
+
+5. Create an account by clicking the "need an account" link.  Passwords must have between 8-12 characters and must include a number, lowercase letter, and upper case letter. After making an account login.
+![](http://imgur.com/uvbVdDd)
+[image 6](http://imgur.com/uvbVdDd)
+
+6. Once logged in you may navigate the tabs to view or change your information.
+![](http://imgur.com/VYNBFW8)
+[image 7](http://imgur.com/VYNBFW8)
+![](http://imgur.com/oKq3qvB)
+[image 8](http://imgur.com/oKq3qvB)
